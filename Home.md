@@ -22,4 +22,5 @@ Every page you arrive to will have a 'back-arrow' icon in the top left. This wil
 ### Tips
 As this app is just out of the development phase you may experience some bugs
 * If the articles filtered by category are not displaying, hit refresh a couple of times or go into an article and back out. We recognise there is an issue in our code and will have it fixed as soon as possible
+* Upon returning to the app after closing it, you must favourite a new article before you can see your ones saved previously(Will be fixed soon)
 * If you need help navigating the app, there is a 'need help?' button in the top right of the home page, this will bring you here (our user guide) which explains everything
